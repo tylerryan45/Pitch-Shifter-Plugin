@@ -5,6 +5,7 @@
   <MAINGROUP id="eBK0BI" name="PitchShifter">
     <GROUP id="{80AEB1D2-7DB5-B9EE-7588-7C70C551B1E3}" name="Source">
       <GROUP id="{DAA41A4E-9AE8-56E6-29BA-47F212502DE6}" name="DSP">
+        <FILE id="a14gMk" name="spline.h" compile="0" resource="0" file="Source/DSP/spline.h"/>
         <FILE id="koXyBd" name="PitchShifterProcessor.cpp" compile="1" resource="0"
               file="Source/DSP/PitchShifterProcessor.cpp"/>
         <FILE id="hGmC1T" name="PitchShifterProcessor.h" compile="0" resource="0"

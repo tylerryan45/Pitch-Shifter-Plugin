@@ -9,6 +9,7 @@
 #pragma once
 
 #include <JuceHeader.h>
+#include "./DSP/PitchShifterProcessor.h"
 
 //==============================================================================
 /**
@@ -54,6 +55,14 @@ public:
     void setStateInformation (const void* data, int sizeInBytes) override;
 
 private:
+    
+    float esp = 0.4;
+    float min_freq = 50.f;
+    float max_freq = 1056.f;
+    float sample_rate = 44100.f;
+    float decay_value = 0.f;
+    
+    PitchShifter pitchShifter = PitchShifter(esp, min_freq, max_freq, sample_rate, decay_value);
     //==============================================================================
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (PitchShifterAudioProcessor)
 };
